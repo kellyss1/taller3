@@ -1,0 +1,14 @@
+server:
+  port: 8090
+
+spring:
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY:}
+      base-url: https://api.groq.com/openai
+      chat:
+        model: openai/gpt-oss-120b
+
+logging:
+  level:
+    org.springframework.ai.chat.client.advisor.SimpleLoggerAdvisor: DEBUG

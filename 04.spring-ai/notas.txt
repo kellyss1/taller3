@@ -1,0 +1,9 @@
+GET http://localhost:8090/chat?message=que es springai?
+Accept: application/json
+
+
+
+-------------
+
+
+https://www.promptingguide.ai/es

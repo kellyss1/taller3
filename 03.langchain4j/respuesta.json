@@ -1,0 +1,40 @@
+//- method: POST
+//- url: https://api.groq.com/openai/v1/chat/completions
+//- headers: [Authorization: Beare...e8], [Content-Type: application/json], [User-Agent: langchain4j-openai]
+{
+  "model" : "qwen/qwen3.8-27b",
+  "messages" : [ {
+    "role" : "system",
+    "content" : "Eres un asitente util. Utiliza las herramientas disponibles para responder a las pregutas del usuario"
+  }, {
+    "role" : "user",
+    "content" : "Qué hora es?"
+  }, {
+    "role" : "assistant",
+    "tool_calls" : [ {
+      "id" : "tvw9b5e9h",
+      "type" : "function",
+      "function" : {
+        "name" : "obtenerFechaHora",
+        "arguments" : "{}"
+      }
+    } ]
+  }, {
+    "role" : "tool",
+    "tool_call_id" : "tvw9b5e9h",
+    "content" : "2026-11-24T09:48:13.505256321"
+  } ],
+  "stream" : false,
+  "tools" : [ {
+    "type" : "function",
+    "function" : {
+      "name" : "obtenerFechaHora",
+      "description" : "Obtiene la hora y fecha actual",
+      "parameters" : {
+        "type" : "object",
+        "properties" : { },
+        "required" : [ ]
+      }
+    }
+  } ]
+}
