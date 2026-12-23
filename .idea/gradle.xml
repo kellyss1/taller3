@@ -14,6 +14,7 @@
             <option value="$PROJECT_DIR$/04.spring-ai" />
             <option value="$PROJECT_DIR$/05.spring-prompt" />
             <option value="$PROJECT_DIR$/07.spring-rag" />
+            <option value="$PROJECT_DIR$/08.pgvector-rag" />
           </set>
         </option>
         <option name="myGradleHome" value="" />

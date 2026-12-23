@@ -1,5 +1,4 @@
 name: spring-rag
-
 services:
   qdrant:
     image: qdrant/qdrant
@@ -7,4 +6,11 @@ services:
       - "6333:6333"
       - "6334:6334"
     volumes:
-      - ./qdrant_storage:/qdrant/storage
+      # Mi PC (Windows): volumen de Docker
+      - qdrant_20262027:/qdrant/storage
+      # Laboratorio (Linux): comentar la línea anterior y usar esta carpeta del equipo
+      # - /qdrant_20262027:/qdrant/storage
+
+# Declara el volumen de Windows; en Linux puede quedarse, no estorba
+volumes:
+  qdrant_20262027:
